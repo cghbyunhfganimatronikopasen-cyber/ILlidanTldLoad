@@ -17,18 +17,6 @@
                      "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.zip",
                      "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.png",
                      "sha256":  "A7588397F4E7621A655D27C6887ADB8492BC10D93BAD0EBEAD53BEA3E5D61B03"
-                 },
-                 {
-                     "id":  "turbo",
-                     "name":  "Турбины",
-                     "name_en":  "Turbines",
-                     "description_en":  "This mod adds 3 turbines. | The small turbine provides +20% thrust and a maximum speed of 75 km/h; | the medium turbine provides +45% thrust and a maximum speed of 110 km/h; | and the large turbine provides +80% thrust, with a maximum speed of 190 km/h.",
-                     "version":  "1.0",
-                     "author":  "Illidan_mod",
-                     "lang":  "ru",
-                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo-981AFD98.zip",
-                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo-981AFD98.png",
-                     "sha256":  "981AFD98BAC651BBCB52ACEB927CA6A385F264960C822A940CD617B0343E757C"
                  }
              ]
 }
