@@ -1,17 +1,29 @@
 {
- "mods": [
-  {
-   "id": "rusifikator",
-   "name": "\u0420\u0443\u0441\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440",
-   "version": "14.2",
-   "lang": "ru",
-   "author": "Illidan_mod",
-   "description": "\u041f\u0435\u0440\u0435\u0432\u043e\u0434\u0447\u0438\u043a \u0438\u0433\u0440\u044b \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u0438\u0439, \u043f\u043e \u0432\u043e\u043f\u0440\u043e\u0441\u0430\u043c - \u0432 [\u0434\u0438\u0441\u043a\u043e\u0440\u0434](https://discord.gg/DnZCdJ9dY)",
-   "name_en": "Russian translation",
-   "description_en": "Russian translation of the game, questions go to [Discord](https://discord.gg/DnZCdJ9dY)",
-   "url": "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.zip",
-   "image": "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.png",
-   "sha256": "A7588397F4E7621A655D27C6887ADB8492BC10D93BAD0EBEAD53BEA3E5D61B03"
-  }
- ]
+    "mods":  [
+                 {
+                     "id":  "rusifikator",
+                     "name":  "Русификатор",
+                     "version":  "14.2",
+                     "lang":  "ru",
+                     "author":  "Illidan_mod",
+                     "description":  "Переводчик игры на русский, по вопросам - в [дискорд](https://discord.gg/DnZCdJ9dY)",
+                     "name_en":  "Russian translation",
+                     "description_en":  "Russian translation of the game, questions go to [Discord](https://discord.gg/DnZCdJ9dY)",
+                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.zip",
+                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.png",
+                     "sha256":  "A7588397F4E7621A655D27C6887ADB8492BC10D93BAD0EBEAD53BEA3E5D61B03"
+                 },
+                 {
+                     "id":  "clock",
+                     "name":  "Хуета полнейшая",
+                     "description":  "Внатуре полнейшая",
+                     "name_en":  "Zalypa23",
+                     "description_en":  "ZalypaNepenis",
+                     "version":  "1.0",
+                     "author":  "Illidan_mod",
+                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/clock-5467209A.zip",
+                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/clock-5467209A.png",
+                     "sha256":  "5467209A08DE53848F36C2463A4600D8AB661761B511E74511C20AFFE04E507C"
+                 }
+             ]
 }
