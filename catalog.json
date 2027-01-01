@@ -1,4 +1,9 @@
 {
+    "app":  {
+                "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/app-4.2-84F44F2D.zip",
+                "version":  "4.2",
+                "sha256":  "84F44F2D47A65312E2487D0E1B79D57CCAB9CA45A698BDCC1BB966343C0633DE"
+            },
     "mods":  [
                  {
                      "id":  "rusifikator",
