@@ -18,6 +18,20 @@
                      "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo-833C2695.zip",
                      "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo-833C2695.png",
                      "sha256":  "833C2695731C1D77C158161F7274A244C2E688C3D0AB0388BCA1A69949490E65"
+                 },
+                 {
+                     "id":  "rusifikator",
+                     "game":  "godot",
+                     "name":  "Русификатор",
+                     "description":  "Переводчик игры на русский, по вопросам - в [дискорд](https://discord.gg/DnZCdJ9dY)",
+                     "name_en":  "Russian translation",
+                     "description_en":  "Russian translation of the game, questions go to [Discord](https://discord.gg/DnZCdJ9dY)",
+                     "version":  "14.2",
+                     "author":  "Illidan_mod",
+                     "lang":  "ru",
+                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator-647FA34E.zip",
+                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator-647FA34E.png",
+                     "sha256":  "647FA34E565B63A85372F13D4DB0A80407A8BB48AAD7BADD23F8A65CB93BEB85"
                  }
              ]
 }
