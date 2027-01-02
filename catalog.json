@@ -43,6 +43,17 @@
                      "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/modtest-8AE6D1EC.zip",
                      "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/modtest-8AE6D1EC.png",
                      "sha256":  "8AE6D1EC42CD69DE3C4178C66F847781DD1ECD9EA1F43EE5FC95ED696A5CB323"
+                 },
+                 {
+                     "id":  "turbo_beta",
+                     "game":  "beta",
+                     "name":  "Тестовый мод на турбину",
+                     "description":  "Тестовый мод на бета версию, качать есть смысл, если хотите проверить работу\\nобещать ничего не могу, автор Ранден,",
+                     "version":  "1.0-beta_TEST_мода",
+                     "author":  "RUNDEN",
+                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo_beta-D6A7E1ED.zip",
+                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/turbo_beta-D6A7E1ED.png",
+                     "sha256":  "D6A7E1ED25424E272DDD6EDFE1AEC9E6E304070CCE8C5EC0D214C55FCCD4ED3B"
                  }
              ]
 }
