@@ -32,6 +32,17 @@
                      "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator-647FA34E.zip",
                      "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator-647FA34E.png",
                      "sha256":  "647FA34E565B63A85372F13D4DB0A80407A8BB48AAD7BADD23F8A65CB93BEB85"
+                 },
+                 {
+                     "id":  "modtest",
+                     "game":  "standard",
+                     "name":  "Мод на тест",
+                     "description":  "Басс буст страшно",
+                     "version":  "14",
+                     "author":  "Illidan_mod",
+                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/modtest-584C74D3.zip",
+                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/modtest-584C74D3.png",
+                     "sha256":  "584C74D3B2CB43C4EAF579027755DF2B69A7A3AE4D8F83AC02814AD2AE530D1C"
                  }
              ]
 }
