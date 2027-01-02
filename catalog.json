@@ -7,19 +7,6 @@
     "api":  "https://nameless-scene-b4d5.cghbyunhfganimatronikopasen.workers.dev",
     "mods":  [
                  {
-                     "id":  "rusifikator",
-                     "name":  "Русификатор",
-                     "version":  "14.2",
-                     "lang":  "ru",
-                     "author":  "Illidan_mod",
-                     "description":  "Переводчик игры на русский, по вопросам - в [дискорд](https://discord.gg/DnZCdJ9dY)",
-                     "name_en":  "Russian translation",
-                     "description_en":  "Russian translation of the game, questions go to [Discord](https://discord.gg/DnZCdJ9dY)",
-                     "url":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.zip",
-                     "image":  "https://raw.githubusercontent.com/cghbyunhfganimatronikopasen-cyber/ILlidanTldLoad/main/rusifikator.png",
-                     "sha256":  "A7588397F4E7621A655D27C6887ADB8492BC10D93BAD0EBEAD53BEA3E5D61B03"
-                 },
-                 {
                      "id":  "turbo",
                      "name":  "Турбины",
                      "description":  "Мод добавляет 3 турбины.\\nМаленькая турбина +20% тяга, максимум разгон до 75 км/ч.\\nСредняя турбина +45% тяга, максимум разгоняет до 110 км/ч.\\nБольшая турбина +80% тяга, 190 км/ч максимум.\\nБаг игры, турбину можно снять только если мотор в машине.",
